@@ -15,7 +15,7 @@ Documentation: https://isabelle-client.readthedocs.io/
 
 isabelle-client is a TCP client for Isabelle server. For more information
 about the server see part 4 of the Isabelle system manual:
-https://isabelle.in.tum.de/dist/Isabelle2025/doc/system.pdf#page=52
+https://dists.isabelle.cit.tum.de/dist/Isabelle2026/doc/system.pdf?token=Isabelle#page=54
 
 
 Current build status

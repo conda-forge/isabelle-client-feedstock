@@ -1,6 +1,5 @@
 {% set name = "isabelle-client" %}
-{% set version = "1.1.3" %}
-{% set python_min = "3.11" %}
+{% set version = "1.1.4" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/isabelle_client-{{ version }}.tar.gz
-  sha256: 61628c24473f40c729c76bd1ec10ad6458525b7ab7a52d75bcf08553bb09260a
+  sha256: 5d031408430cae529707238bbbb06343f9a56c5154afb0d279679fa06ee3f0cc
 
 build:
   noarch: python
@@ -19,7 +18,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - uv-build >=0.13.9
+    - uv-build
   run:
     - python >={{ python_min }}
     - pydantic
