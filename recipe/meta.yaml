@@ -18,7 +18,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - uv-build >=0.13.9
+    - uv-build
   run:
     - python >={{ python_min }}
     - pydantic
